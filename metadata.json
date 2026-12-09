@@ -1,0 +1,6 @@
+{
+  "name": "MY WIDGET",
+  "description": "Create and customize Photo, Clock, Calendar, and Music widgets with custom shapes, colors, and real home-screen rendering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
